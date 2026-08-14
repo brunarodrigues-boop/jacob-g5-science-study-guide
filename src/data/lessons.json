@@ -1,0 +1,1070 @@
+[
+ {
+  "num": 1,
+  "title": "Spinning Earth: day, night, and moving shadows",
+  "tag": "Persistent gap",
+  "needs_image": false,
+  "content": "<div class=\"content-block\"><h3>Earth spins once every 24 hours</h3><p>Earth rotates, or spins, on its axis. One full spin takes 24 hours. The side facing the Sun has day, and the side facing away has night. The Sun does not travel around Earth.</p></div><div class=\"content-block\"><h3>Matching globe positions to times</h3><p>On a globe model with a lamp as the Sun, position tells you the time.</p><table><thead><tr><th>Position on the globe</th><th>Time of day</th></tr></thead><tbody><tr><td>Facing the Sun directly</td><td>Noon</td></tr><tr><td>Facing directly away from the Sun (180 degrees)</td><td>Midnight</td></tr><tr><td>Turning toward the Sun</td><td>Morning, near sunrise</td></tr><tr><td>Turning away from the Sun</td><td>Evening, near sunset</td></tr></tbody></table></div><div class=\"content-block\"><h3>Modeling day and night</h3><p>To model one full day-night cycle, spin the globe around one time. Do not move the Moon. The Moon does not cause day and night. Moving Earth around the Sun models a whole year, not a day.</p></div><div class=\"content-block\"><h3>Why shadows sweep across the ground</h3><p>Earth's spin makes the Sun appear to move from east to west. Shadows always point away from the Sun. In the morning the Sun is in the east, so shadows point west. By evening the Sun is in the west, so shadows point east. The object never turns; only its shadow moves.</p></div><div class=\"content-block\"><h3>What to watch for</h3><p>A common trap is moving the Moon around Earth to model a day. Day and night come from Earth's own spin, so the model needs one full turn of Earth. Another trap is calling the spot facing the Sun midnight. Facing the Sun means noon, and facing directly away means midnight. Also, a flagpole does not turn during the day. The Sun's apparent motion is what moves the shadow.</p></div>",
+  "questions": [
+   {
+    "stem": "Kim notices it is bright at noon and dark at midnight. This cycle repeats every 24 hours. What motion of Earth causes the cycle of day and night?",
+    "choices": {
+     "a": "Earth's yearly orbit around the Sun",
+     "b": "The Moon circling around Earth each month",
+     "c": "Earth's daily spin on its own axis",
+     "d": "The Sun traveling in a circle around Earth"
+    },
+    "correct": "c",
+    "explain": "<strong>Answer C is correct.</strong> Earth spins on its axis once every 24 hours, turning each side toward and then away from the Sun.",
+    "distractor_feedback": {
+     "a": "This mixes up the yearly orbit with the daily spin. The orbit takes a year and explains seasons and constellations, not day and night.",
+     "b": "The Moon takes about a month to circle Earth, and its motion does not decide which side of Earth faces the Sun.",
+     "d": "The Sun does not travel around Earth. It only appears to move because Earth itself is spinning."
+    }
+   },
+   {
+    "stem": "A globe model shows four cities. City P faces the Sun directly. City Q is a quarter turn from P, city R is 180 degrees from P, and city S is three quarters of a turn from P. What time is it at city R?",
+    "choices": {
+     "a": "About midnight, because R faces directly away from the Sun",
+     "b": "About noon, because R gets the strongest sunlight of the day",
+     "c": "About sunrise, because R is just now turning toward the Sun",
+     "d": "About sunset, because R is just now turning away from the Sun"
+    },
+    "correct": "a",
+    "explain": "<strong>Answer A is correct.</strong> A place 180 degrees from the Sun-facing side is turned fully away from the Sun, which is midnight.",
+    "distractor_feedback": {
+     "b": "This is the trap of flipping noon and midnight on a globe model. The city getting the strongest sunlight is the one facing the Sun, not the one turned fully away.",
+     "c": "Sunrise happens at a quarter turn from noon, not on the exact opposite side of the globe.",
+     "d": "Sunset also happens at a quarter turn from noon. City R has already turned as far from the Sun as it can."
+    }
+   },
+   {
+    "stem": "Mr. Lee gives students a lamp for the Sun, a globe for Earth, and a small ball for the Moon. He asks them to model one complete day-night cycle. What should a student do?",
+    "choices": {
+     "a": "Move the small ball around the globe one full time",
+     "b": "Move the globe around the lamp one full time",
+     "c": "Tilt the globe toward the lamp and then back again",
+     "d": "Spin the globe around one full time in place"
+    },
+    "correct": "d",
+    "explain": "<strong>Answer D is correct.</strong> One full spin of Earth models one full day-night cycle, since rotation is what creates day and night.",
+    "distractor_feedback": {
+     "a": "Moving the Moon models the Moon's monthly orbit. The Moon has no role in creating day and night.",
+     "b": "Moving the globe around the lamp models a whole year, not a single day.",
+     "c": "Tilting the globe relates to seasons. It does not show the day-night cycle."
+    }
+   },
+   {
+    "stem": "Maria marks the shadow of a flagpole every two hours. In the morning the shadow points west. By evening it points east. What explains this pattern?",
+    "choices": {
+     "a": "The flagpole slowly turns to face a new direction every hour of the day",
+     "b": "Earth's spin makes the Sun appear to cross the sky, moving the shadow",
+     "c": "The Sun truly orbits Earth once each day, dragging the shadow with it",
+     "d": "Earth moves closer to the Sun in the evening, stretching out the shadow"
+    },
+    "correct": "b",
+    "explain": "<strong>Answer B is correct.</strong> As Earth rotates, the Sun appears to travel east to west, and shadows sweep in the opposite direction.",
+    "distractor_feedback": {
+     "a": "Poles and posts do not turn during the day. This is the trap of giving the object its own motion instead of Earth.",
+     "c": "The Sun only appears to cross our sky. Earth's spin creates that appearance; the Sun does not orbit Earth.",
+     "d": "Earth's distance from the Sun barely changes in one day, and distance does not control which way a shadow points."
+    }
+   },
+   {
+    "stem": "Jacob video-calls a friend who lives on the opposite side of Earth. It is noon where Jacob lives, and the Sun is high in his sky. What is most likely true for his friend?",
+    "choices": {
+     "a": "It is around midnight, because his friend faces away from the Sun",
+     "b": "It is also noon, because all of Earth gets sunlight at the same time",
+     "c": "It is sunrise, because the Sun is just reaching his friend's side",
+     "d": "It is winter there, because seasons flip on the far side of Earth"
+    },
+    "correct": "a",
+    "explain": "<strong>Answer A is correct.</strong> The opposite side of Earth faces away from the Sun at that moment, so it is around midnight there.",
+    "distractor_feedback": {
+     "b": "Only the half of Earth facing the Sun has daylight at any moment. Both sides cannot have noon at once.",
+     "c": "Sunrise happens a quarter turn from noon, not on the exact opposite side of Earth.",
+     "d": "Seasons depend on the hemisphere and Earth's tilt, not on being on the day side or night side."
+    }
+   }
+  ]
+ },
+ {
+  "num": 2,
+  "title": "Orbiting Earth: the year, constellations, and flipped seasons",
+  "tag": "Persistent gap",
+  "needs_image": false,
+  "content": "<div class=\"content-block\"><h3>One year is one trip around the Sun</h3><p>Earth revolves, or orbits, around the Sun. One full orbit takes one year, about 365 days. Earth spins as it orbits, so both motions happen at once.</p></div><div class=\"content-block\"><h3>Why constellations change with the seasons</h3><p>At night we see the stars on Earth's dark side. As Earth moves along its orbit, the night side faces a new part of space each season. So Orion shines in winter skies, and other constellations take over in summer. The pattern repeats every year because the orbit repeats every year.</p></div><div class=\"content-block\"><h3>Rotation or revolution?</h3><table><thead><tr><th>Motion</th><th>How long it takes</th><th>What it causes</th></tr></thead><tbody><tr><td>Rotation (spin on the axis)</td><td>24 hours</td><td>Day and night, daily shadow changes, stars wheeling in one night</td></tr><tr><td>Revolution (orbit around the Sun)</td><td>One year</td><td>The yearly pattern of constellations, part of the seasons</td></tr></tbody></table></div><div class=\"content-block\"><h3>Tilt, not distance, makes the seasons</h3><p>Earth's axis is tilted, and the tilt points the same way all year. The hemisphere tilted toward the Sun gets more direct sunlight and has summer. The hemisphere tilted away gets less direct sunlight and has winter. Distance from the Sun is not the reason for seasons.</p></div><div class=\"content-block\"><h3>June is winter south of the equator</h3><p>The two hemispheres always have opposite seasons. In June, the Northern Hemisphere tilts toward the Sun, so it has summer. The Southern Hemisphere tilts away, so it has winter. In December, the seasons flip.</p></div><div class=\"content-block\"><h3>What to watch for</h3><p>A common trap is blaming a yearly star pattern on Earth's daily spin. The daily spin explains star motion during one night. The yearly orbit explains why constellations change month by month. Another trap is thinking June means summer everywhere. South of the equator, June is winter, because that hemisphere is tilted away from the Sun.</p></div>",
+  "questions": [
+   {
+    "stem": "Vida can see Orion easily every January, but not in July. Each January it returns to her sky. What causes this repeating yearly pattern?",
+    "choices": {
+     "a": "Earth's daily rotation on its axis",
+     "b": "The Moon blocking different stars each month",
+     "c": "The stars slowly drifting in circles around the Sun",
+     "d": "Earth's year-long orbit around the Sun"
+    },
+    "correct": "d",
+    "explain": "<strong>Answer D is correct.</strong> Earth's position along its orbit changes through the year, so the night sky faces new constellations each season and repeats yearly.",
+    "distractor_feedback": {
+     "a": "Daily rotation explains star motion during one night. It cannot explain a pattern that takes a whole year to repeat.",
+     "b": "The Moon can block only a tiny patch of sky for a short time. It does not hide constellations for months.",
+     "c": "Stars are far too distant to circle our Sun. They only seem to shift because Earth changes position."
+    }
+   },
+   {
+    "stem": "A science club lists changes people notice in the sky. They want to sort each change by the Earth motion that causes it. Which change happens because Earth revolves around the Sun, not because it rotates?",
+    "choices": {
+     "a": "The Sun appears to rise in the east every morning",
+     "b": "Different constellations appear season by season",
+     "c": "Shadows grow shorter and then longer during one day",
+     "d": "Stars seem to wheel across the sky during one night"
+    },
+    "correct": "b",
+    "explain": "<strong>Answer B is correct.</strong> The changing seasonal constellations come from Earth's changing position along its yearly orbit.",
+    "distractor_feedback": {
+     "a": "Sunrise each morning comes from Earth's daily spin, not from its orbit.",
+     "c": "Shadow changes during a single day come from the daily spin.",
+     "d": "Stars wheeling across the sky in one night is a daily-spin effect."
+    }
+   },
+   {
+    "stem": "Two students argue about seasons. Ana says Earth's tilt causes them. Ben says Earth is closer to the Sun in summer. Who is right, and why?",
+    "choices": {
+     "a": "Ana, because the tilted hemisphere facing the Sun gets more direct light",
+     "b": "Ben, because being closer to the Sun always makes a planet much hotter",
+     "c": "Both, because tilt and distance change by equal amounts during the year",
+     "d": "Neither, because seasons are caused by Earth spinning faster in summer"
+    },
+    "correct": "a",
+    "explain": "<strong>Answer A is correct.</strong> The tilt of Earth's axis changes how directly sunlight strikes each hemisphere, which creates the seasons.",
+    "distractor_feedback": {
+     "b": "This is the distance misconception. Earth is actually slightly farther from the Sun during Northern Hemisphere summer.",
+     "c": "Distance barely changes and is not a cause of seasons, so the two ideas are not equally right.",
+     "d": "Earth's spin speed stays the same all year and has nothing to do with seasons."
+    }
+   },
+   {
+    "stem": "Jacob's pen pal lives in Argentina, in the Southern Hemisphere. Jacob writes to her in June. What season is it in her city, and why?",
+    "choices": {
+     "a": "Summer, because the Southern Hemisphere is tilted toward the Sun in June",
+     "b": "Summer, because Earth moves closest to the Sun during the month of June",
+     "c": "Winter, because the Southern Hemisphere is tilted away from the Sun in June",
+     "d": "Winter, because Earth swings farthest from the Sun during the month of June"
+    },
+    "correct": "c",
+    "explain": "<strong>Answer C is correct.</strong> In June the Southern Hemisphere is tilted away from the Sun, so it receives less direct sunlight and has winter.",
+    "distractor_feedback": {
+     "a": "This assumes June brings summer everywhere. The hemispheres are tilted opposite ways, so their seasons are always opposite.",
+     "b": "This is the distance trap. Earth's distance from the Sun barely changes and does not cause seasons.",
+     "d": "The season is right but the reason is not. Seasons come from the tilt, not from how far away the Sun is."
+    }
+   },
+   {
+    "stem": "In December, Jacob builds a snowman in Texas. That same week, a student in Australia, in the Southern Hemisphere, writes about her weather. What is most likely true for her?",
+    "choices": {
+     "a": "She is also having winter, since December brings winter everywhere on Earth",
+     "b": "She is having summer, since her hemisphere is tilted toward the Sun then",
+     "c": "She is having spring, since southern seasons run three months behind northern ones",
+     "d": "She is having winter, since Australia sits farther from the Sun in December"
+    },
+    "correct": "b",
+    "explain": "<strong>Answer B is correct.</strong> In December the Southern Hemisphere tilts toward the Sun, so Australia has summer while Texas has winter.",
+    "distractor_feedback": {
+     "a": "December is not winter everywhere. The two hemispheres always have opposite seasons.",
+     "c": "Southern seasons are not delayed by three months. They are flipped, happening at opposite times of year.",
+     "d": "Distance from the Sun does not set the seasons, and the whole planet is at nearly the same distance at once."
+    }
+   }
+  ]
+ },
+ {
+  "num": 3,
+  "title": "Food webs: producers, consumers, decomposers",
+  "tag": "Persistent gap",
+  "needs_image": false,
+  "content": "<div class=\"content-block\"><h3>Producers make their own food</h3><p>Producers use sunlight, water, and carbon dioxide (CO<sub>2</sub>) to make their own food. Grass, parsley, bushes, and trees are all producers. Producers bring the Sun's energy into the food web. Every food chain starts with them.</p></div><div class=\"content-block\"><h3>Consumers eat other living things</h3><p>Consumers cannot make food, so they eat other organisms. Herbivores eat plants. Carnivores eat animals. Omnivores eat both. Caterpillars, birds, mice, and snakes are all consumers.</p></div><div class=\"content-block\"><h3>Decomposers are nature's recyclers</h3><p>Decomposers feed on dead plants and animals. Mushrooms, other fungi, and bacteria are decomposers. A mushroom has no green parts and cannot use sunlight to make food. It is never a producer.</p></div><div class=\"content-block\"><h3>The three roles at a glance</h3><table><thead><tr><th>Role</th><th>How it gets food</th><th>Examples</th></tr></thead><tbody><tr><td>Producer</td><td>Makes its own food using sunlight</td><td>Grass, parsley, trees</td></tr><tr><td>Consumer</td><td>Eats plants or other animals</td><td>Caterpillar, bird, mouse</td></tr><tr><td>Decomposer</td><td>Breaks down dead material</td><td>Mushroom, bacteria</td></tr></tbody></table></div><div class=\"content-block\"><h3>Naming the eaters in order</h3><p>Take the chain grass, grasshopper, mouse, snake. The grass is the producer. The grasshopper eats the producer, so it is the primary consumer. The mouse is the secondary consumer, and the snake is the tertiary (third) consumer. To count carnivores, check what each animal eats, not how big it is.</p></div><div class=\"content-block\"><h3>What to watch for</h3><p>A common trap is thinking a mushroom is a producer. Mushrooms never make their own food; they are decomposers. Birds are consumers, not decomposers, because they eat living things. Another trap is starting the consumer labels too early. Grass to grasshopper is producer to primary consumer, not primary to secondary.</p></div>",
+  "questions": [
+   {
+    "stem": "A garden is home to plants, insects, birds, and fungi. Each organism gets its food in a different way. Which organism makes its own food using energy from sunlight?",
+    "choices": {
+     "a": "A parsley plant growing in the soil",
+     "b": "A mushroom sprouting on a rotting log",
+     "c": "A caterpillar chewing on green leaves",
+     "d": "A bird hunting insects in the grass"
+    },
+    "correct": "a",
+    "explain": "<strong>Answer A is correct.</strong> Plants like parsley are producers that use sunlight to make their own food.",
+    "distractor_feedback": {
+     "b": "This is the mushroom trap. A mushroom has no way to use sunlight and feeds on dead material instead.",
+     "c": "A caterpillar gets its energy by eating leaves, so it is a consumer.",
+     "d": "A bird gets its energy by eating other organisms, so it is a consumer."
+    }
+   },
+   {
+    "stem": "A mushroom grows on the shady forest floor, far from direct sunlight. It keeps growing anyway. How does the mushroom get the energy it needs to live?",
+    "choices": {
+     "a": "It uses sunlight to make food inside its cap",
+     "b": "It hunts and eats tiny insects in the soil",
+     "c": "It breaks down dead plants and animals nearby",
+     "d": "It soaks up rainwater and turns it into food"
+    },
+    "correct": "c",
+    "explain": "<strong>Answer C is correct.</strong> A mushroom is a decomposer that gets energy by breaking down dead material.",
+    "distractor_feedback": {
+     "a": "Mushrooms are not green and cannot use sunlight to make food. Only producers can do that.",
+     "b": "Mushrooms do not hunt. They feed on material that is already dead.",
+     "d": "Rainwater carries no food energy. No organism can turn plain water into food."
+    }
+   },
+   {
+    "stem": "In a prairie food chain, grass is eaten by a grasshopper, the grasshopper is eaten by a mouse, and the mouse is eaten by a snake. Which pair of labels is correct?",
+    "choices": {
+     "a": "The grass is a primary consumer, and the grasshopper is a secondary consumer",
+     "b": "The grasshopper is a primary consumer, and the mouse is a secondary consumer",
+     "c": "The mouse is a tertiary consumer, and the snake is the chain's primary consumer",
+     "d": "The snake is a secondary consumer, and the grass is the chain's decomposer"
+    },
+    "correct": "b",
+    "explain": "<strong>Answer B is correct.</strong> The first animal to eat the producer is the primary consumer, and the next eater is the secondary consumer.",
+    "distractor_feedback": {
+     "a": "This starts the consumer labels one step too early. Grass makes its own food, so it is the producer, not any kind of consumer.",
+     "c": "This flips the top and bottom of the chain. The snake eats last, not first.",
+     "d": "The snake is the third eater in this chain, and grass is a living producer, not a decomposer."
+    }
+   },
+   {
+    "stem": "A desert food web shows cactus and grass as the plants. A grasshopper and a rabbit eat the plants. A lizard eats grasshoppers, a hawk eats lizards and rabbits, and a snake eats rabbits. How many carnivores are in this web?",
+    "choices": {
+     "a": "One, since only the hawk hunts other animals",
+     "b": "Five, since every animal in the web eats meat",
+     "c": "Two, since only the hawk and the snake hunt",
+     "d": "Three, since the lizard, hawk, and snake eat meat"
+    },
+    "correct": "d",
+    "explain": "<strong>Answer D is correct.</strong> The lizard, hawk, and snake all eat other animals, which makes exactly three carnivores.",
+    "distractor_feedback": {
+     "a": "The hawk is not alone. Any animal that eats other animals counts as a carnivore.",
+     "b": "The grasshopper and rabbit eat only plants, so they are herbivores, not carnivores.",
+     "c": "This misses the lizard, which eats grasshoppers, so it is a carnivore too."
+    }
+   },
+   {
+    "stem": "A builder wants to strip all the grass from a field for a parking lot. Students say this would harm the field's food web. What important job does the grass do?",
+    "choices": {
+     "a": "It keeps the number of carnivores from growing too large",
+     "b": "It breaks down dead animals and returns them to the soil",
+     "c": "It captures the Sun's energy and becomes food for consumers",
+     "d": "It takes in energy from the soil and passes it to the animals"
+    },
+    "correct": "c",
+    "explain": "<strong>Answer C is correct.</strong> As a producer, grass captures the Sun's energy and passes it into the food web when consumers eat it.",
+    "distractor_feedback": {
+     "a": "Controlling carnivore numbers is not the grass's role. Grass sits at the start of the food web as a producer.",
+     "b": "Breaking down dead material is a decomposer's job, not a producer's.",
+     "d": "Plants do not take energy from the soil. Soil gives nutrients, but the energy comes from sunlight."
+    }
+   }
+  ]
+ },
+ {
+  "num": 4,
+  "title": "Matter cycles: nothing is created or lost in an ecosystem",
+  "tag": "Persistent gap",
+  "needs_image": false,
+  "content": "<div class=\"content-block\"><h3>Eating never creates matter</h3><p>When an animal eats, it does not make new matter. The matter in the food becomes part of the animal's body. Matter is never created or destroyed in an ecosystem. It only moves and changes form.</p></div><div class=\"content-block\"><h3>The path matter travels</h3><ul><li>Producers take in matter from the air, water, and soil.</li><li>Consumers eat producers or other consumers.</li><li>Living things die or leave waste behind.</li><li>Decomposers break the dead material down.</li><li>Nutrients return to the soil, water, and air for producers to use again.</li></ul></div><div class=\"content-block\"><h3>Decomposers close the loop</h3><p>Without decomposers, matter would stay locked in dead leaves and bodies. Decomposers such as fungi, bacteria, and worms break dead material into nutrients. Plants pull those nutrients from the soil and grow. That is how matter from a dead bird can end up back inside a tree.</p></div><div class=\"content-block\"><h3>What to watch for</h3><p>A common trap is saying an animal produces new matter by eating. Eating only moves matter from the food into the eater. Another trap is thinking matter is lost at each level of a food chain. It is passed along and eventually returned to the environment. When a question asks how matter gets back to the plants, look for decomposers breaking down dead material.</p></div>",
+  "questions": [
+   {
+    "stem": "A mouse eats seeds all summer and slowly grows bigger. Its body gains mass week after week. Where does the new matter in its body come from?",
+    "choices": {
+     "a": "The mouse's body creates new matter as it digests",
+     "b": "The matter in the seeds becomes part of the mouse",
+     "c": "Sunlight turns directly into matter inside the mouse",
+     "d": "The air adds matter to the mouse while it breathes"
+    },
+    "correct": "b",
+    "explain": "<strong>Answer B is correct.</strong> The mouse's new mass is matter that moved from the seeds into its body; no matter was created.",
+    "distractor_feedback": {
+     "a": "Bodies cannot create matter. Digestion only rearranges the matter that was already in the food.",
+     "c": "Sunlight is energy, not matter. Energy cannot simply become body mass in a mouse.",
+     "d": "Animals cannot build body mass out of air. Breathing supplies oxygen for using food, not building material."
+    }
+   },
+   {
+    "stem": "A grassland has plants, grasshoppers that eat the plants, and mice that eat the grasshoppers. A student wants to describe how matter moves through this ecosystem. Which statement describes it best?",
+    "choices": {
+     "a": "Matter is created by producers and lost at each consumer level",
+     "b": "Matter is used up completely once a consumer digests its food",
+     "c": "Matter flows one way from plants to mice and then disappears",
+     "d": "Matter moves from producers to consumers and back to the environment"
+    },
+    "correct": "d",
+    "explain": "<strong>Answer D is correct.</strong> Matter is conserved: it passes from producers to consumers and returns to the environment through waste and decomposers.",
+    "distractor_feedback": {
+     "a": "This is the created-and-lost trap. Producers gather matter that already exists, and consumers pass it along instead of losing it.",
+     "b": "Digested matter is not used up. It becomes part of the consumer or returns to the environment as waste.",
+     "c": "Matter never disappears from an ecosystem. Decomposers send it back for producers to reuse."
+    }
+   },
+   {
+    "stem": "An oak tree drops leaves, caterpillars eat the leaves, and birds eat the caterpillars. Eventually the birds die. Which step returns nutrients to the soil so the oak can use them again?",
+    "choices": {
+     "a": "The birds flying to new trees and spreading seeds around",
+     "b": "The caterpillars chewing the leaves into smaller pieces",
+     "c": "Decomposers breaking down the dead birds and fallen leaves",
+     "d": "The oak tree pulling matter out of the sunlight it absorbs"
+    },
+    "correct": "c",
+    "explain": "<strong>Answer C is correct.</strong> Decomposers break dead material into nutrients that enter the soil, where the oak's roots can take them up again.",
+    "distractor_feedback": {
+     "a": "Spreading seeds grows new plants, but it does not return the nutrients locked in dead bodies to the soil.",
+     "b": "Chewing only makes smaller pieces of leaf. The matter is still inside the caterpillars, not back in the soil.",
+     "d": "Sunlight is energy, not matter. A tree cannot pull nutrients out of light."
+    }
+   },
+   {
+    "stem": "A student says a squirrel produces brand-new matter when it eats acorns, and that is why it grows. Is the student correct?",
+    "choices": {
+     "a": "No, the squirrel only rearranges matter that was already in the acorns",
+     "b": "Yes, animals must produce new matter or they could never grow bigger",
+     "c": "Yes, digestion changes food into energy, and energy becomes new matter",
+     "d": "No, squirrels get their new matter mostly from the water they drink"
+    },
+    "correct": "a",
+    "explain": "<strong>Answer A is correct.</strong> Eating moves existing matter from the acorns into the squirrel; nothing brand-new is produced.",
+    "distractor_feedback": {
+     "b": "Growth does not require making new matter. Animals grow by adding matter that already existed in their food.",
+     "c": "Energy and matter are not the same thing, and digestion does not turn one into the other.",
+     "d": "Water adds water to the body, but the building materials for growth come from the food itself."
+    }
+   },
+   {
+    "stem": "Gardeners bury fruit scraps in a compost bin. Months later the scraps are gone, and the soil in the bin is rich and dark. What most likely happened to the matter in the scraps?",
+    "choices": {
+     "a": "It was destroyed bit by bit as the scraps dried out in the bin",
+     "b": "It changed into pure energy that the nearby garden plants soaked up",
+     "c": "It floated away into the air and left nothing behind in the bin",
+     "d": "It was broken down by decomposers and became part of the soil"
+    },
+    "correct": "d",
+    "explain": "<strong>Answer D is correct.</strong> Decomposers broke the scraps into nutrients, so the matter moved into the soil instead of disappearing.",
+    "distractor_feedback": {
+     "a": "Matter cannot be destroyed by drying. Drying only moves water out of the scraps.",
+     "b": "Matter does not change into pure energy in a compost bin. The atoms in the scraps still exist.",
+     "c": "Some gases do leave a compost bin, but the rich, dark soil shows plenty of matter stayed behind."
+    }
+   }
+  ]
+ },
+ {
+  "num": 5,
+  "title": "Conservation of mass and the particle model",
+  "tag": "Persistent gap",
+  "needs_image": false,
+  "content": "<div class=\"content-block\"><h3>Mass is conserved</h3><p>In every change, physical or chemical, matter is not created or destroyed. If nothing gets in or out, the total mass stays exactly the same. Scientists call this the conservation of mass.</p></div><div class=\"content-block\"><h3>Closed system or open system?</h3><p>A sealed container is a closed system. Nothing can enter or leave, so the mass never changes. An open container lets gases escape or enter. Then the scale reading can change, even though no matter was destroyed.</p></div><div class=\"content-block\"><h3>What the scale will show</h3><table><thead><tr><th>Change</th><th>Container</th><th>What the scale shows</th></tr></thead><tbody><tr><td>Ice melts</td><td>Sealed jar</td><td>Same mass</td></tr><tr><td>Water evaporates and condenses on the lid</td><td>Covered pot</td><td>Same mass</td></tr><tr><td>Tablet fizzes and makes gas</td><td>Open cup</td><td>Mass goes down, because gas escaped</td></tr><tr><td>Tablet fizzes and makes gas</td><td>Sealed bottle</td><td>Same mass</td></tr></tbody></table></div><div class=\"content-block\"><h3>Matter is made of tiny moving particles</h3><p>All matter is made of particles far too small to see. The particles are always moving, and there is empty space between them. A drop of food coloring spreads through still water because its particles move and mix. The coloring is still the same substance; no new substance forms.</p></div><div class=\"content-block\"><h3>Evidence from a syringe</h3><p>You can push in the plunger of a sealed syringe full of air. That works because there is empty space between air particles. When you let go, the plunger springs back, because moving particles push on it. A same-mass-before-and-after result is good evidence too, but for a different claim: conservation of mass.</p></div><div class=\"content-block\"><h3>What to watch for</h3><p>A common trap is thinking melting makes ice lose mass. In a sealed container, the mass stays the same through any state change. Another trap is saying chemical reactions turn mass into energy. When mass seems to drop in an open cup, the missing mass left as a gas. Finally, food coloring spreading through water shows mixing particles, not a new substance.</p></div>",
+  "questions": [
+   {
+    "stem": "An ice cube sits inside a tightly sealed jar on a scale. The scale reads 300 grams. Later, the ice has melted completely. What will the scale read now?",
+    "choices": {
+     "a": "Less than 300 grams, since ice loses mass when it turns into liquid",
+     "b": "More than 300 grams, since liquid water weighs more than solid ice",
+     "c": "Exactly 300 grams, since all the matter stayed inside the sealed jar",
+     "d": "More than 300 grams, since melting pulls in warmth from the room's air"
+    },
+    "correct": "c",
+    "explain": "<strong>Answer C is correct.</strong> Melting is a physical change, and in a sealed jar no matter can enter or leave, so the mass is unchanged.",
+    "distractor_feedback": {
+     "a": "This is the melting-loses-mass trap. Changing from solid to liquid rearranges particles but removes nothing.",
+     "b": "Melting does not add matter. The same particles are simply in liquid form.",
+     "d": "Warmth is energy, not matter. Heat flowing in does not change the amount of matter on the scale."
+    }
+   },
+   {
+    "stem": "Leo drops a fizzing antacid tablet into an open glass of water on a scale. Bubbles rise and pop for a minute. After the fizzing stops, the scale shows less mass than before. Why?",
+    "choices": {
+     "a": "The gas made by the reaction escaped into the air",
+     "b": "The reaction converted some of the mass into energy",
+     "c": "The tablet's matter was destroyed as it dissolved away",
+     "d": "The water lost mass because it warmed up while fizzing"
+    },
+    "correct": "a",
+    "explain": "<strong>Answer A is correct.</strong> The reaction produced a gas, and in an open glass that gas floated away, carrying its mass with it.",
+    "distractor_feedback": {
+     "b": "This is the mass-to-energy trap. Chemical changes in a cup do not convert matter into energy.",
+     "c": "Dissolving and reacting do not destroy matter. Every particle still exists somewhere.",
+     "d": "Warming does not remove mass from water. Temperature and mass are separate properties."
+    }
+   },
+   {
+    "stem": "A covered pot of soup is heated gently and then cooled. Droplets of water form on the inside of the lid. The pot weighed 250 grams before and 250 grams after. Why did the mass stay the same?",
+    "choices": {
+     "a": "The droplets fell back into the soup before the weighing",
+     "b": "Water evaporated but stayed trapped inside the covered pot",
+     "c": "Heating a liquid never changes any of it into a gas at all",
+     "d": "The lid pressed down on the soup and held its weight steady"
+    },
+    "correct": "b",
+    "explain": "<strong>Answer B is correct.</strong> The pot was a closed system: the water that evaporated condensed on the lid, so all the matter stayed inside.",
+    "distractor_feedback": {
+     "a": "The droplets did not need to fall back. Even hanging on the lid, they are inside the pot and count in its mass.",
+     "c": "Heated liquids do evaporate. The droplets on the lid prove some soup water became vapor and condensed.",
+     "d": "A lid does not press mass into place. The mass stayed constant because no matter could leave."
+    }
+   },
+   {
+    "stem": "Mia adds one drop of blue food coloring to a glass of still water. She does not stir or shake it. An hour later, all the water is an even light blue. What best explains this?",
+    "choices": {
+     "a": "The water changed the coloring into a new blue substance",
+     "b": "The coloring melted and then sank evenly through the water",
+     "c": "Invisible currents from the room stirred the water for her",
+     "d": "Moving particles of coloring spread out through the water"
+    },
+    "correct": "d",
+    "explain": "<strong>Answer D is correct.</strong> Particles of water and coloring are always moving, so the coloring spreads evenly without any stirring.",
+    "distractor_feedback": {
+     "a": "This is the new-substance trap. The coloring is unchanged; its particles just mixed among the water particles.",
+     "b": "Food coloring is already a liquid, so it cannot melt. Sinking also would not color the top of the water.",
+     "c": "No stirring is needed. Particles of liquids move on their own all the time."
+    }
+   },
+   {
+    "stem": "Sam seals air inside a syringe. He can push the plunger partway in, and when he lets go, it springs back out. Which claim do these two observations best support?",
+    "choices": {
+     "a": "Air is made of moving particles with empty space between them",
+     "b": "Air keeps the same mass before and after it gets squeezed",
+     "c": "Air is a single solid substance that bends under pressure",
+     "d": "Air turns into a liquid when it is squeezed inside a syringe"
+    },
+    "correct": "a",
+    "explain": "<strong>Answer A is correct.</strong> Squeezing shows there is empty space between particles, and the spring-back shows the particles are moving and pushing.",
+    "distractor_feedback": {
+     "b": "Same-mass evidence supports conservation of mass. Squeezing and spring-back tell us about particle structure instead.",
+     "c": "A solid keeps its shape and cannot be squeezed into a much smaller space the way air can.",
+     "d": "Nothing in the syringe became liquid. The air stayed a gas the whole time."
+    }
+   }
+  ]
+ },
+ {
+  "num": 6,
+  "title": "Physical or chemical? Judge by the evidence",
+  "tag": "Persistent gap",
+  "needs_image": false,
+  "content": "<div class=\"content-block\"><h3>Two kinds of changes</h3><p>In a physical change, no new substance forms. Melting, tearing, mixing, and dissolving are physical changes. In a chemical change, a new substance forms. Strong clues include gas bubbles from a reaction, an unexpected new color, heat or light given off, or a new smell.</p></div><div class=\"content-block\"><h3>Tricky look-alikes</h3><p>Tea steeping turns water brown, but the tea particles only dissolved. No new substance formed, so it is a physical change. Salt dissolving in water is also physical, and evaporation can bring the salt back. But when baking soda meets an acid, bubbles of carbon dioxide (CO<sub>2</sub>) form. That gas is a new substance, so the change is chemical.</p></div><div class=\"content-block\"><h3>Reactants and products</h3><p>Reactants are the substances you start with. Products are the new substances that form. In pancake batter, lactic acid and baking soda are the reactants. The carbon dioxide gas that makes the batter rise is a product. A product never belongs in the reactant list.</p></div><div class=\"content-block\"><h3>Mixtures can be taken apart</h3><p>In a mixture, each substance keeps its own properties. Salt water is a mixture: the salt and the water can be separated again.</p><table><thead><tr><th>To separate</th><th>Use</th></tr></thead><tbody><tr><td>Iron pieces from sand</td><td>A magnet</td></tr><tr><td>Sand from water</td><td>A filter</td></tr><tr><td>Salt from water</td><td>Evaporation</td></tr></tbody></table></div><div class=\"content-block\"><h3>What to watch for</h3><p>A common trap is calling every color change chemical. Tea steeping is dissolving, which is physical. The opposite trap is calling a bubbling batter physical. Bubbles made by a reaction mean a new gas formed, which is chemical. Also remember: carbon dioxide is a product of the baking soda reaction, not a reactant, and salt water is a mixture you can separate.</p></div>",
+  "questions": [
+   {
+    "stem": "Ella mixes baking soda with vinegar in a cup. The mixture fizzes, and foam pours over the rim. What kind of change is this, and how can she tell?",
+    "choices": {
+     "a": "Physical, because the two ingredients simply mixed together",
+     "b": "Chemical, because the bubbles show a new gas was produced",
+     "c": "Physical, because fizzing is just air escaping from the vinegar",
+     "d": "Chemical, because the mixture grew bigger as the foam rose up"
+    },
+    "correct": "b",
+    "explain": "<strong>Answer B is correct.</strong> The fizzing shows a new substance, carbon dioxide gas, was produced, which is the mark of a chemical change.",
+    "distractor_feedback": {
+     "a": "This is the just-mixing trap. Simple mixing never makes fizzing and foam; a reaction happened.",
+     "c": "Vinegar does not hold that much hidden air. The bubbles are a brand-new gas made by the reaction.",
+     "d": "Foam growing taller is about volume, not about what formed. Volume can change in physical changes too."
+    }
+   },
+   {
+    "stem": "Jack steeps a tea bag in a mug of hot water. The water slowly turns light brown. Has a chemical change happened?",
+    "choices": {
+     "a": "Yes, because any color change proves a new substance formed",
+     "b": "Yes, because hot water always reacts chemically with leaves",
+     "c": "No, because tea particles dissolved without forming a new substance",
+     "d": "No, because nothing at all moved from the tea bag into the water"
+    },
+    "correct": "c",
+    "explain": "<strong>Answer C is correct.</strong> Steeping is dissolving: tea particles spread into the water, and no new substance forms.",
+    "distractor_feedback": {
+     "a": "This is the color-change trap. Color can change during dissolving, which is physical.",
+     "b": "Hot water speeds up dissolving, but speeding something up is not a chemical reaction.",
+     "d": "Something clearly moved into the water, since it turned brown. Tea particles spread out of the bag."
+    }
+   },
+   {
+    "stem": "In a bakery, lactic acid in buttermilk reacts with baking soda. Carbon dioxide gas forms and makes the batter rise. Which pair lists the reactants of this reaction?",
+    "choices": {
+     "a": "Baking soda and carbon dioxide",
+     "b": "Carbon dioxide and the risen batter",
+     "c": "Lactic acid and carbon dioxide",
+     "d": "Lactic acid and baking soda"
+    },
+    "correct": "d",
+    "explain": "<strong>Answer D is correct.</strong> Reactants are the starting substances, and this reaction starts with lactic acid and baking soda.",
+    "distractor_feedback": {
+     "a": "This puts a product on the starting line. Carbon dioxide is created by the reaction, so it cannot be a reactant.",
+     "b": "Both of these appear after the reaction happens. Reactants are the ingredients present before it starts.",
+     "c": "Lactic acid belongs, but carbon dioxide is what the reaction makes, not what it starts with."
+    }
+   },
+   {
+    "stem": "A cooking class talks about combining substances. Some combinations can be undone, and some cannot. Which combination is a mixture, where both substances keep their own properties and can be separated again?",
+    "choices": {
+     "a": "Salt stirred into a warm glass of drinking water",
+     "b": "Iodine mixed into flour, turning it blue-black",
+     "c": "A log burning slowly into ash and gray smoke",
+     "d": "Batter baking into a golden brown pancake"
+    },
+    "correct": "a",
+    "explain": "<strong>Answer A is correct.</strong> Salt water is a mixture: the salt and water keep their properties, and evaporation can separate them again.",
+    "distractor_feedback": {
+     "b": "Iodine reacts with the starch in flour and turns blue-black. A new color from a reaction means this is not a simple mixture.",
+     "c": "Burning is a chemical change. Ash and smoke are new substances, and you cannot turn them back into a log.",
+     "d": "Baking causes chemical changes. The cooked pancake cannot be separated back into raw batter."
+    }
+   },
+   {
+    "stem": "Nora has a jar of sand mixed with iron filings and salt. She wants to separate all three materials. Which plan works best?",
+    "choices": {
+     "a": "Melt the mixture slowly over a flame and pour off each melted layer as it cools back down",
+     "b": "Stir the whole mixture into water, then pour it through a filter to catch all three parts at once",
+     "c": "Use a magnet for the iron, then add water, filter out the sand, and evaporate the water to get the salt",
+     "d": "Shake the jar hard so the salt rises to the top, then scoop each layer out with a small spoon"
+    },
+    "correct": "c",
+    "explain": "<strong>Answer C is correct.</strong> Each tool matches one part: the magnet grabs the iron, the filter catches the sand, and evaporation leaves the salt behind.",
+    "distractor_feedback": {
+     "a": "Melting would not separate these substances, and sand and iron do not melt at kitchen temperatures.",
+     "b": "A filter catches the sand and iron, but dissolved salt passes right through with the water.",
+     "d": "Salt does not float to the top of a shaken jar. Shaking only mixes the materials even more."
+    }
+   }
+  ]
+ },
+ {
+  "num": 7,
+  "title": "Where rain goes: infiltration, groundwater, and Earth's water budget",
+  "tag": "Persistent gap",
+  "needs_image": false,
+  "content": "<div class=\"content-block\"><h3>Infiltration: water soaks down</h3><p>When rain lands on soil, much of it soaks downward through the soil and through cracks in rock. This soaking-in is called infiltration. It is not condensation. Condensation is water vapor turning into liquid, like fog forming in cool air.</p></div><div class=\"content-block\"><h3>Groundwater feeds streams slowly</h3><p>Water stored underground is called groundwater. It moves slowly and seeps into streams for weeks after the rain ends. That keeps forest streams flowing steadily. On bare rock, water cannot soak in. It races away as surface runoff, so those streams flood fast and then dry up.</p></div><div class=\"content-block\"><h3>Earth's water budget</h3><table><thead><tr><th>Where the water is</th><th>How much</th></tr></thead><tbody><tr><td>Oceans (salt water)</td><td>About 97 percent of all water on Earth</td></tr><tr><td>Glaciers and ice sheets</td><td>The largest share of the fresh water</td></tr><tr><td>Groundwater</td><td>More than all lakes and rivers combined</td></tr><tr><td>Lakes and rivers</td><td>A very small share</td></tr></tbody></table></div><div class=\"content-block\"><h3>Percent puzzles</h3><p>Some questions give a part and its percent, then ask for the whole. If 2 percent of the fresh water equals 100 tanks, the whole is 50 times bigger: 5,000 tanks. Quick multipliers: 1 percent means times 100, 2 percent means times 50, and 10 percent means times 10.</p></div><div class=\"content-block\"><h3>What to watch for</h3><p>A common trap is picking condensation when water moves down through soil and rock. That downward journey is infiltration. Another trap is crediting shade or cooler air for steady streams. Steady streams come from groundwater slowly seeping in. With percent problems, check your multiplier so the answer is not 10 times too small.</p></div>",
+  "questions": [
+   {
+    "stem": "Rain falls on the land above a limestone cave. Weeks later, drops of that rainwater fall from the cave ceiling. Which process carried the water down through the soil and rock?",
+    "choices": {
+     "a": "Condensation",
+     "b": "Evaporation",
+     "c": "Precipitation",
+     "d": "Infiltration"
+    },
+    "correct": "d",
+    "explain": "<strong>Answer D is correct.</strong> Infiltration is water soaking down through soil and cracks in rock, which is how rain reaches a cave.",
+    "distractor_feedback": {
+     "a": "This is the condensation trap. Condensation is vapor turning into liquid drops, not water traveling down through the ground.",
+     "b": "Evaporation moves water up into the air as vapor, the opposite direction from this journey.",
+     "c": "Precipitation is rain or snow falling from clouds. It ended the moment the rain reached the ground."
+    }
+   },
+   {
+    "stem": "Two hills receive equal rainfall. The forested hill has streams that flow steadily all summer. The bare rocky hill has streams that flood and then dry up. What best explains the difference?",
+    "choices": {
+     "a": "Rain soaks into the forest soil and slowly feeds the streams as groundwater",
+     "b": "Shade from the trees slows evaporation and makes extra rain fall on the forest",
+     "c": "Tree roots pump water up from the streams and release it slowly downhill",
+     "d": "The rocky hill's streams dry up because bare rock soaks up water like a sponge"
+    },
+    "correct": "a",
+    "explain": "<strong>Answer A is correct.</strong> Forest soil stores rain as groundwater and releases it slowly, while bare rock sheds water as fast runoff.",
+    "distractor_feedback": {
+     "b": "This is the shade trap. Shade changes temperature a little, but it cannot store weeks of water for a stream.",
+     "c": "Roots do not pump stream water uphill. Trees take in water; they are not pumps for streams.",
+     "d": "Solid bare rock soaks up almost nothing. That is exactly why its streams flood and then dry out."
+    }
+   },
+   {
+    "stem": "Mr. Diaz shows the class a chart of all the water on Earth. He asks the class to find the one true statement. Which statement about Earth's water is true?",
+    "choices": {
+     "a": "Rivers and lakes together hold most of Earth's fresh water",
+     "b": "Glaciers and ice sheets hold most of Earth's fresh water",
+     "c": "Groundwater holds most of the water on Earth, salt included",
+     "d": "Oceans hold only about half of all the water on Earth"
+    },
+    "correct": "b",
+    "explain": "<strong>Answer B is correct.</strong> Most of Earth's fresh water is frozen in glaciers and ice sheets.",
+    "distractor_feedback": {
+     "a": "Rivers and lakes are actually one of the smallest freshwater stores on Earth.",
+     "c": "Groundwater is a big freshwater store, but the oceans hold far more water overall.",
+     "d": "Oceans hold about 97 percent of Earth's water, far more than half."
+    }
+   },
+   {
+    "stem": "A student compares the places Earth stores its fresh water. She wants to rank them from biggest to smallest. Which comparison is correct?",
+    "choices": {
+     "a": "Surface water in lakes and rivers is greater than all groundwater",
+     "b": "Ocean water counts as fresh water because rain comes from the ocean",
+     "c": "Water stored underground is greater than water in lakes and rivers",
+     "d": "Glacier ice is salt water, so it is not part of the freshwater supply"
+    },
+    "correct": "c",
+    "explain": "<strong>Answer C is correct.</strong> Groundwater holds far more fresh water than all surface lakes and rivers combined.",
+    "distractor_feedback": {
+     "a": "This flips the sizes. Lakes and rivers are tiny compared with the water stored underground.",
+     "b": "Ocean water is salt water. Rain forming from it does not make the ocean itself fresh.",
+     "d": "Glacier ice is frozen fresh water, and it is the largest freshwater store of all."
+    }
+   },
+   {
+    "stem": "In a model of Earth's water, the easily reached groundwater fills 100 tanks. That amount equals 2 percent of all the fresh water in the model. About how many tanks would hold all the fresh water?",
+    "choices": {
+     "a": "500 tanks",
+     "b": "5,000 tanks",
+     "c": "2,000 tanks",
+     "d": "50,000 tanks"
+    },
+    "correct": "b",
+    "explain": "<strong>Answer B is correct.</strong> If 100 tanks is 2 percent, the whole is 100 times 50, which is 5,000 tanks.",
+    "distractor_feedback": {
+     "a": "500 comes from multiplying by 5. Two percent of the whole means multiplying the part by 50.",
+     "c": "2,000 comes from multiplying by 20, which would match 5 percent, not 2 percent.",
+     "d": "50,000 treats the 100 tanks as a much smaller percent. Two percent of 50,000 would be 1,000 tanks, not 100."
+    }
+   }
+  ]
+ },
+ {
+  "num": 8,
+  "title": "Earth's four systems and how they interact",
+  "tag": "Persistent gap",
+  "needs_image": false,
+  "content": "<div class=\"content-block\"><h3>Earth's four systems</h3><table><thead><tr><th>System</th><th>What it includes</th></tr></thead><tbody><tr><td>Geosphere</td><td>Rock, soil, sand, and landforms</td></tr><tr><td>Hydrosphere</td><td>All of Earth's water: oceans, lakes, ice, groundwater</td></tr><tr><td>Atmosphere</td><td>The layer of air around Earth</td></tr><tr><td>Biosphere</td><td>All living things</td></tr></tbody></table></div><div class=\"content-block\"><h3>Rain shadow: air meets mountain</h3><p>Wind pushes moist air up a mountainside. As the air rises, it cools, and its water vapor condenses into clouds. Rain falls on that side of the mountain. The far side gets dry air and very little rain. This is the atmosphere interacting with the geosphere.</p></div><div class=\"content-block\"><h3>Lake fog: water meets air</h3><p>During the day, water evaporates from a lake into the air. Overnight, the air above the lake cools. The water vapor condenses into tiny droplets, making fog over the water. This is the hydrosphere interacting with the atmosphere.</p></div><div class=\"content-block\"><h3>Living things shape the land</h3><p>The biosphere and geosphere interact whenever living things move or break rock and soil. Tree roots grow into cracks and slowly split rocks apart. Earthworms tunnel through soil and mix it. Animals dig burrows and pile up the soil.</p></div><div class=\"content-block\"><h3>What to watch for</h3><p>A common trap is explaining a rain shadow with underground water. The real cause is rising air that cools and drops rain on one side. Another trap is saying a lake releases cold air or pollutants to make fog. Fog is water that evaporated from the lake and condensed in the cool night air. To name the interacting systems, ask what each thing in the scene is made of.</p></div>",
+  "questions": [
+   {
+    "stem": "A teacher draws four circles labeled geosphere, hydrosphere, atmosphere, and biosphere. She asks the class to match each system with one example. Which list matches every system correctly?",
+    "choices": {
+     "a": "Geosphere: soil; hydrosphere: a lake; atmosphere: wind; biosphere: a fox",
+     "b": "Geosphere: clouds; hydrosphere: soil; atmosphere: a lake; biosphere: a fox",
+     "c": "Geosphere: a fox; hydrosphere: wind; atmosphere: soil; biosphere: a lake",
+     "d": "Geosphere: a lake; hydrosphere: wind; atmosphere: a fox; biosphere: soil"
+    },
+    "correct": "a",
+    "explain": "<strong>Answer A is correct.</strong> Soil is geosphere, a lake is hydrosphere, wind is moving air in the atmosphere, and a fox is a living part of the biosphere.",
+    "distractor_feedback": {
+     "b": "Clouds are part of the atmosphere, and soil belongs to the geosphere, so this list scrambles the systems.",
+     "c": "A fox is a living thing, which makes it biosphere, and soil is geosphere. Each example here is misplaced.",
+     "d": "A lake is liquid water, which belongs to the hydrosphere. Every match in this list is shuffled."
+    }
+   },
+   {
+    "stem": "One side of a mountain range is green and rainy. The other side is a dry desert. What best explains why the rainy side gets so much rain?",
+    "choices": {
+     "a": "Underground water flows to one side of the mountain and leaks out as rain",
+     "b": "The rainy side sits closer to the ocean floor, where all the storms are made",
+     "c": "The desert side's sand soaks up the rain before it can ever hit the ground",
+     "d": "Moist air rises up the mountain, cools, forms clouds, and drops its rain"
+    },
+    "correct": "d",
+    "explain": "<strong>Answer D is correct.</strong> Rising air cools, its vapor condenses, and rain falls on the side facing the wind, leaving the far side in a dry rain shadow.",
+    "distractor_feedback": {
+     "a": "This is the underground-water trap. Rain comes from moisture in the air, not from groundwater leaking upward.",
+     "b": "Storms are not made on the ocean floor, and distance alone does not split one mountain range into wet and dry sides.",
+     "c": "Deserts are dry because little rain falls there, not because sand catches rain in midair."
+    }
+   },
+   {
+    "stem": "On a cool fall morning, thick fog covers a lake. The fog fades as the day warms up. Which interaction created the fog?",
+    "choices": {
+     "a": "The lake released cold air that trapped pollutants above the water",
+     "b": "The soil under the lake let off steam that gathered over the surface",
+     "c": "Lake water evaporated, and overnight cooling condensed the vapor into fog",
+     "d": "Clouds sank down from the sky and rested on the lake during the night"
+    },
+    "correct": "c",
+    "explain": "<strong>Answer C is correct.</strong> Water that evaporated from the lake condensed in the cool night air, forming fog above the surface.",
+    "distractor_feedback": {
+     "a": "This is the cold-air-and-pollutants trap. Fog is just condensed water vapor, not trapped pollution.",
+     "b": "Fog is not underground steam. It forms in the air from moisture the lake gave off earlier.",
+     "d": "Fog forms in place near the ground. Clouds do not sink down and park on lakes overnight."
+    }
+   },
+   {
+    "stem": "Students list observations from a hike. They must find the one that shows the biosphere interacting with the geosphere. Which observation shows that interaction?",
+    "choices": {
+     "a": "Fish swimming through the cool water of a deep mountain lake",
+     "b": "Tree roots slowly splitting a large boulder apart as they grow",
+     "c": "Wind lifting dry sand and piling it into tall rounded dunes",
+     "d": "Rain slowly dissolving minerals out of a limestone cliff face"
+    },
+    "correct": "b",
+    "explain": "<strong>Answer B is correct.</strong> A living tree (biosphere) physically breaking rock (geosphere) is a biosphere-geosphere interaction.",
+    "distractor_feedback": {
+     "a": "Fish in water shows the biosphere meeting the hydrosphere, since a lake is water.",
+     "c": "Wind moving sand is the atmosphere shaping the geosphere. No living thing is involved.",
+     "d": "Rain wearing away a cliff is the hydrosphere acting on the geosphere. Nothing alive is doing the work."
+    }
+   },
+   {
+    "stem": "Moist wind blows in from the sea toward a tall mountain range. The solid mountain pushes the moving air upward, the air cools, and rain falls on the side facing the wind. Which two of Earth's systems interact when the mountain pushes the air upward?",
+    "choices": {
+     "a": "The atmosphere and the geosphere",
+     "b": "The hydrosphere and the biosphere",
+     "c": "The biosphere and the atmosphere",
+     "d": "The hydrosphere and the geosphere"
+    },
+    "correct": "a",
+    "explain": "<strong>Answer A is correct.</strong> The mountain is solid rock, which is part of the geosphere, and moving air belongs to the atmosphere. The rock lifting the air is those two systems interacting.",
+    "distractor_feedback": {
+     "b": "Rain means water is nearby, but the lifting is done by solid rock acting on moving air, and no living things are part of it.",
+     "c": "No living things take part when a rocky mountain pushes air upward, so the biosphere is not one of the two systems here.",
+     "d": "Water vapor rides along inside the air, but the two things touching are the solid mountain and the moving air itself."
+    }
+   }
+  ]
+ },
+ {
+  "num": 9,
+  "title": "Shaping the land: weathering, erosion, deposition, and rocks",
+  "tag": "Persistent gap",
+  "needs_image": false,
+  "content": "<div class=\"content-block\"><h3>Weathering breaks rock apart</h3><p>Weathering is the breaking of rock into smaller pieces. A powerful kind is ice wedging. Water seeps into a crack and freezes. Ice takes up more space than water, so it pushes the crack wider. After many freeze-thaw winters, the rock splits.</p></div><div class=\"content-block\"><h3>Erosion carves, deposition builds</h3><table><thead><tr><th>Landform</th><th>Carved or built?</th><th>Process</th></tr></thead><tbody><tr><td>Canyon</td><td>Carved out</td><td>Erosion</td></tr><tr><td>Valley</td><td>Carved out</td><td>Erosion</td></tr><tr><td>Delta</td><td>Built up</td><td>Deposition</td></tr><tr><td>Sand dune</td><td>Built up</td><td>Deposition</td></tr><tr><td>Alluvial fan (a fan-shaped pile of sediment)</td><td>Built up</td><td>Deposition</td></tr></tbody></table></div><div class=\"content-block\"><h3>From loose sediment to solid rock</h3><p>Rivers carry weathered pieces away, which is erosion. Where the water slows, the pieces drop, which is deposition. Layers of sediment pile up, press together, and cement into sedimentary rock. The order is: weather, erode, deposit, compact.</p></div><div class=\"content-block\"><h3>The three rock families</h3><p>Igneous rock forms when melted rock cools and hardens, sometimes looking glassy. Sedimentary rock forms from compacted layers of sediment. Metamorphic rock forms when heat and pressure change a rock deep underground, often making bands. A complete rock-cycle explanation must cover every observation, including melted rock.</p></div><div class=\"content-block\"><h3>What to watch for</h3><p>A common trap is saying a canyon forms from piled-up sediment. Canyons are carved by erosion; deltas and dunes are built by deposition. Another trap is blaming a mountain crack on wind alone. Water freezing and thawing in the crack is usually the cause. And when a question shows glassy, layered, and banded rocks together, pick the explanation that covers all three rock types.</p></div>",
+  "questions": [
+   {
+    "stem": "High on a mountain, a boulder has a crack that grows a little wider every winter. In summer the crack stops growing. What is the most likely cause?",
+    "choices": {
+     "a": "Wind-blown sand grinding the crack wider during the winter",
+     "b": "Sunlight heating the boulder until the rock slowly melts",
+     "c": "Water freezing in the crack, expanding, and thawing again",
+     "d": "Earthquakes shaking the mountain a little bit every winter"
+    },
+    "correct": "c",
+    "explain": "<strong>Answer C is correct.</strong> Ice wedging widens cracks: water freezes, expands, thaws, and repeats winter after winter.",
+    "distractor_feedback": {
+     "a": "This is the wind trap. Wind-blown sand polishes surfaces slowly, but it does not pry one crack wider only in winter.",
+     "b": "Sunlight cannot melt rock. Rock melts only at extreme temperatures deep inside Earth.",
+     "d": "Earthquakes do not arrive on a winter schedule. A crack that grows in cold months points to freezing water."
+    }
+   },
+   {
+    "stem": "A geography quiz asks students to connect landforms to the processes that made them. Which statement correctly pairs a landform with the process that formed it?",
+    "choices": {
+     "a": "A canyon forms where a flowing river piles up sediment layer by layer",
+     "b": "A delta forms where a river slows down and drops the sediment it carries",
+     "c": "A sand dune forms where fast wind carves deep grooves into hard rock",
+     "d": "A valley forms where a glacier drops all of its rocks in one long line"
+    },
+    "correct": "b",
+    "explain": "<strong>Answer B is correct.</strong> When a river slows, it drops its sediment, and that deposition builds a delta.",
+    "distractor_feedback": {
+     "a": "This is the reversed pairing. Piling up sediment is deposition, which builds features; a canyon is carved out by erosion.",
+     "c": "Wind carving grooves is erosion, but a sand dune is a pile that wind built by dropping sand.",
+     "d": "Glaciers help carve valleys as they move. Dropping rocks in a line builds a ridge, not a valley."
+    }
+   },
+   {
+    "stem": "A poster shows four steps: rock breaks apart, rivers carry the pieces away, the pieces settle in layers at a lake bottom, and the layers press together for many years. What forms at the end?",
+    "choices": {
+     "a": "Sedimentary rock made of compacted layers",
+     "b": "A brand-new mountain lifted by the layers",
+     "c": "Igneous rock formed as the layers slowly melt",
+     "d": "Soil that washes away before it can harden"
+    },
+    "correct": "a",
+    "explain": "<strong>Answer A is correct.</strong> Weathering, erosion, deposition, and compaction are the steps that create sedimentary rock.",
+    "distractor_feedback": {
+     "b": "This is the mountain trap. Mountains are pushed up by forces inside Earth, not by sediment settling in a lake.",
+     "c": "Igneous rock needs melting and cooling. Nothing melts in these four steps.",
+     "d": "The final step shows the layers pressing together and hardening, not washing away."
+    }
+   },
+   {
+    "stem": "A geologist explores one region and finds glassy rocks, sandy layered rocks, banded rocks, and rocks that look partly melted. Which explanation covers all of these observations?",
+    "choices": {
+     "a": "Weathering slowly made all the sedimentary layers, and heat and pressure deep underground made the banded rocks",
+     "b": "Every single rock in the region formed from layers of sand that rivers carried in and pressed tightly together",
+     "c": "All of the rocks formed when lava from one ancient volcano cooled at different speeds across the whole region",
+     "d": "Cooling magma made the igneous rocks, heat and pressure made the banded rocks, and compacted sediment made the layers"
+    },
+    "correct": "d",
+    "explain": "<strong>Answer D is correct.</strong> Only the full rock cycle, with igneous, metamorphic, and sedimentary processes, explains every rock the geologist found.",
+    "distractor_feedback": {
+     "a": "This is a partly-right answer that skips the glassy and partly melted rocks. Those need cooling magma.",
+     "b": "Pressed sand explains only the layered rocks. It cannot explain the glassy or banded ones.",
+     "c": "Cooling lava explains only the glassy rocks. Layered and banded rocks form in completely different ways."
+    }
+   },
+   {
+    "stem": "Over thousands of years, a river cuts a deep canyon through a plateau. Near the sea, the same river builds a wide fan-shaped delta. Which pairing of processes is correct?",
+    "choices": {
+     "a": "Erosion carved the canyon, and deposition built the delta",
+     "b": "Deposition carved the canyon, and erosion built the delta",
+     "c": "Weathering built both landforms as the rock broke apart",
+     "d": "Deposition formed both landforms as sediment piled higher"
+    },
+    "correct": "a",
+    "explain": "<strong>Answer A is correct.</strong> Erosion removes material to carve the canyon, and deposition drops material to build the delta.",
+    "distractor_feedback": {
+     "b": "This reverses both processes. Carving is done by moving water and sediment; building happens where sediment drops.",
+     "c": "Weathering only breaks rock into pieces where it sits. It does not carve canyons or build deltas by itself.",
+     "d": "Deposition only builds. A canyon is missing material, so something had to carry that material away."
+    }
+   }
+  ]
+ },
+ {
+  "num": 10,
+  "title": "Classifying materials: conductors, insulators, and properties",
+  "tag": "Persistent gap",
+  "needs_image": false,
+  "content": "<div class=\"content-block\"><h3>Sorting materials by properties</h3><p>Materials can be sorted by properties such as hardness, color, state, magnetism, and how well they carry heat or electricity. Some properties are strong evidence for what a material is. Others are weak evidence, because many different materials share them.</p></div><div class=\"content-block\"><h3>The best test for a metal</h3><p>Metals conduct electricity and heat very well. That makes conduction the best evidence that an object is metal. Weak clues: making a sound when dropped, being solid, or not dissolving in water. Glass, wood, and many plastics can match those weak clues too.</p></div><div class=\"content-block\"><h3>Conductors and insulators</h3><table><thead><tr><th>Group</th><th>Examples</th><th>In a circuit</th></tr></thead><tbody><tr><td>Conductors</td><td>Paper clip, safety pin, aluminum foil</td><td>The bulb lights up</td></tr><tr><td>Insulators</td><td>Rubber eraser, wooden toothpick, cotton ball</td><td>The bulb stays dark</td></tr></tbody></table></div><div class=\"content-block\"><h3>Reading a data table</h3><p>Data tables answer questions row by row. Suppose a table shows how long water takes to drain through each soil: gravel 2 minutes, sand 4 minutes, silt 20 minutes, clay 45 minutes. For a desert garden that needs fast drainage, sand and gravel are the best picks. Read every row before choosing an answer.</p></div><div class=\"content-block\"><h3>What to watch for</h3><p>A common trap is using sound or solidness as proof that something is metal. The strong evidence is conducting electricity or heat. Another trap is mixing up the groups: paper clips, safety pins, and foil are conductors, while erasers, toothpicks, and cotton are insulators. With data tables, slow-draining soils like silt and clay are the wrong pick when a plant needs fast drainage.</p></div>",
+  "questions": [
+   {
+    "stem": "A class tests objects in a simple circuit with a bulb. The bulb lights with some objects and stays dark with others. Which group contains only insulators?",
+    "choices": {
+     "a": "A paper clip, a safety pin, and aluminum foil",
+     "b": "A rubber eraser, a toothpick, and a cotton ball",
+     "c": "A steel spoon, a brass key, and a copper wire",
+     "d": "An iron nail, a metal coin, and a metal zipper"
+    },
+    "correct": "b",
+    "explain": "<strong>Answer B is correct.</strong> Rubber, wood, and cotton block the flow of electricity, so they are insulators.",
+    "distractor_feedback": {
+     "a": "This is the conductor-insulator flip. Paper clips, safety pins, and foil are all metal, and they let current flow.",
+     "c": "The spoon, key, and wire are all metal conductors. The bulb would light with each one.",
+     "d": "Nails, coins, and metal zippers conduct electricity, so none of them is an insulator."
+    }
+   },
+   {
+    "stem": "Priya finds a shiny gray object on the playground. She wants proof of what it is made of. Which observation would be the best evidence that the object is metal?",
+    "choices": {
+     "a": "It makes a loud ringing sound when it is dropped",
+     "b": "It stays a solid when it sits at room temperature",
+     "c": "It does not dissolve when it is placed in water",
+     "d": "It lets electricity flow through it in a circuit"
+    },
+    "correct": "d",
+    "explain": "<strong>Answer D is correct.</strong> Conducting electricity is a property that strongly points to metal, while the other clues fit many materials.",
+    "distractor_feedback": {
+     "a": "This is the sound trap. A glass marble also rings when dropped, so sound cannot prove metal.",
+     "b": "Being solid is weak evidence. Wood, plastic, and rock are also solids at room temperature.",
+     "c": "Not dissolving proves little. Most plastics, glass, and stone also refuse to dissolve in water."
+    }
+   },
+   {
+    "stem": "Two spoons sit in a mug of hot cocoa: one plastic and one stainless steel. After two minutes, the steel handle feels much warmer than the plastic one. What does this show about steel?",
+    "choices": {
+     "a": "It melts a little in hot liquids and stores the warmth",
+     "b": "It is heavier than plastic, so it can hold much more heat",
+     "c": "It conducts thermal (heat) energy well, like most other metals",
+     "d": "It changes chemically whenever it touches a hot liquid"
+    },
+    "correct": "c",
+    "explain": "<strong>Answer C is correct.</strong> Metals are good thermal conductors, so heat travels quickly up the steel handle.",
+    "distractor_feedback": {
+     "a": "Steel does not melt in hot cocoa. Its melting point is far above any kitchen temperature.",
+     "b": "Being heavier is about mass, not about how quickly heat travels through a material.",
+     "d": "No new substance forms in the spoon. Warming up is a physical change, not a chemical one."
+    }
+   },
+   {
+    "stem": "A gardener needs soil that drains fast for desert plants. A data table shows drain times: gravel 2 minutes, sand 4 minutes, silt 20 minutes, and clay 45 minutes. Which mix should she choose?",
+    "choices": {
+     "a": "Sand and gravel, since water passed through them the fastest",
+     "b": "Silt and clay, since they hold plenty of water for the plants",
+     "c": "Clay and gravel, since a slow soil will balance out a fast soil",
+     "d": "Sand and silt, since medium drain times are the safest choice"
+    },
+    "correct": "a",
+    "explain": "<strong>Answer A is correct.</strong> The table shows gravel and sand let water through fastest, which matches the need for fast drainage.",
+    "distractor_feedback": {
+     "b": "This is the holding-water trap. Desert plants rot in soggy soil, and the question asks for fast drainage.",
+     "c": "Mixing in a slow soil defeats the goal. Clay would trap water around the roots.",
+     "d": "Silt drains slowly at 20 minutes. A medium speed is not what the gardener asked for."
+    }
+   },
+   {
+    "stem": "Marco sorts objects into two groups. Group 1: copper wire, aluminum foil, iron nail. Group 2: rubber band, glass marble, wooden block. Which property did he most likely use to sort them?",
+    "choices": {
+     "a": "Whether each object floats or sinks in water",
+     "b": "Whether each object is a solid or a liquid",
+     "c": "Whether each object conducts electricity",
+     "d": "Whether each object is human-made or natural"
+    },
+    "correct": "c",
+    "explain": "<strong>Answer C is correct.</strong> Group 1 holds metal conductors and Group 2 holds insulators, so conductivity separates them cleanly.",
+    "distractor_feedback": {
+     "a": "Floating depends on density, and some objects in both groups would sink.",
+     "b": "Every object listed is a solid, so state could not split them into two groups.",
+     "d": "All six objects are human-made items, so that property could not separate them."
+    }
+   }
+  ]
+ },
+ {
+  "num": 11,
+  "title": "Evidence that fits the claim",
+  "tag": "Persistent gap",
+  "needs_image": false,
+  "content": "<div class=\"content-block\"><h3>Claims need matching evidence</h3><p>A claim is a statement someone thinks is true. Evidence is an observation or measurement that tests the claim. The best evidence speaks directly to the claim, not just to the same topic.</p></div><div class=\"content-block\"><h3>Numbers beat sounds-related</h3><p>When a claim compares amounts, look for measurements. Take the claim that a plant's new mass did not come mostly from the soil. The best evidence: the plant gained 12 grams while the soil lost almost none. Roots spreading through the soil sounds related, but it never compares the masses, so it cannot test the claim.</p></div><div class=\"content-block\"><h3>Match the evidence to the claim</h3><table><thead><tr><th>Claim</th><th>Best evidence</th></tr></thead><tbody><tr><td>Gas is made of moving particles with space between them</td><td>It can be squeezed, and the plunger springs back</td></tr><tr><td>Mass is conserved during a change</td><td>A sealed container weighs the same before and after</td></tr><tr><td>Dissolving salt is a physical change</td><td>Evaporating the water brings the salt back</td></tr></tbody></table></div><div class=\"content-block\"><h3>Pick the right measurement</h3><p>An investigation question tells you what to measure. To learn which towel absorbs more water, measure the grams of water each towel holds. Keep everything else the same. A measurement that cannot change the answer is the wrong one to collect.</p></div><div class=\"content-block\"><h3>What to watch for</h3><p>A common trap is choosing an observation that mentions the right topic but never tests the claim. Ask: does this evidence actually compare what the claim compares? Another trap is swapping evidence types. Squeezing and spring-back support particle claims. Same-mass-before-and-after supports conservation claims.</p></div>",
+  "questions": [
+   {
+    "stem": "A class grows a bean plant in a jar of soil and keeps a careful log. The claim to test: the plant's new mass did not come mostly from the soil. Which log entry is the best evidence for this claim?",
+    "choices": {
+     "a": "The roots grew longer and spread through all of the soil",
+     "b": "The leaves turned a darker green as the plant grew taller",
+     "c": "The plant was watered with the same amount every morning",
+     "d": "The plant gained 40 grams while the soil lost almost none"
+    },
+    "correct": "d",
+    "explain": "<strong>Answer D is correct.</strong> Comparing the plant's mass gain with the soil's tiny loss directly tests where the mass came from.",
+    "distractor_feedback": {
+     "a": "This is the sounds-related trap. Root growth mentions soil, but it never compares the plant's gain with the soil's loss.",
+     "b": "Leaf color says nothing about where the plant's new mass came from.",
+     "c": "Equal watering is good experiment design, but it is not evidence about the soil's mass."
+    }
+   },
+   {
+    "stem": "A student claims that matter is not created or destroyed when ice melts. She runs several tests and collects results. Which result best supports her claim?",
+    "choices": {
+     "a": "The melted water looks clear and has no smell at all",
+     "b": "A sealed jar of ice weighs the same after the ice melts",
+     "c": "The air in a syringe can be squeezed into a smaller space",
+     "d": "The ice cubes float at the very top of a glass of water"
+    },
+    "correct": "b",
+    "explain": "<strong>Answer B is correct.</strong> Equal mass before and after in a sealed container shows no matter appeared or disappeared.",
+    "distractor_feedback": {
+     "a": "Clearness and smell describe the water's properties, not whether any matter appeared or disappeared.",
+     "c": "Squeezing air supports a claim about particles and empty space, a different claim entirely.",
+     "d": "Floating is about density. It does not track whether the total amount of matter changed."
+    }
+   },
+   {
+    "stem": "A student claims that a gas is made of tiny particles with empty space between them. He plans to share one observation with the class. Which observation best supports this claim?",
+    "choices": {
+     "a": "The gas can be squeezed into a much smaller space",
+     "b": "The gas has the same mass before and after squeezing",
+     "c": "The gas cannot be seen, even in very bright light",
+     "d": "The gas fills a balloon and makes it feel very light"
+    },
+    "correct": "a",
+    "explain": "<strong>Answer A is correct.</strong> Squeezing a gas into less space is evidence that its particles have empty space between them.",
+    "distractor_feedback": {
+     "b": "This is the swapped-evidence trap. Same-mass results support conservation of mass, not particle structure.",
+     "c": "Being invisible does not reveal structure. Many things are hard to see for other reasons.",
+     "d": "A light feeling tells us about weight, not about particles and the space between them."
+    }
+   },
+   {
+    "stem": "Ravi wants to find out which of two paper towel brands absorbs more water. He can collect only one kind of data. What should he measure?",
+    "choices": {
+     "a": "How rough each towel feels when he rubs it",
+     "b": "How fast each towel dries out on a clothesline",
+     "c": "How many grams of water each towel soaks up",
+     "d": "How much each brand of towels costs at the store"
+    },
+    "correct": "c",
+    "explain": "<strong>Answer C is correct.</strong> Measuring the grams of water each towel holds directly answers the absorbing question.",
+    "distractor_feedback": {
+     "a": "Roughness is a texture observation. It does not measure how much water a towel takes in.",
+     "b": "Drying speed measures water leaving the towel, not how much the towel can soak up.",
+     "d": "Price matters for shopping, but it cannot answer a question about absorbing water."
+    }
+   },
+   {
+    "stem": "Dani stirs 10 grams of salt into one jar of water and 10 grams of sand into a second jar. She shakes both jars and lets them sit for five minutes. What should Dani expect to observe?",
+    "choices": {
+     "a": "Both the salt and the sand settle in a layer at the bottom of their jars",
+     "b": "The salt seems to vanish into the water, while the sand settles at the bottom",
+     "c": "Both the salt and the sand dissolve until the two jars look like plain water",
+     "d": "The sand seems to vanish into the water, while the salt settles at the bottom"
+    },
+    "correct": "b",
+    "explain": "<strong>Answer B is correct.</strong> Salt dissolves — its pieces spread through the water too small to see, and evaporating the water would bring the salt back. Sand does not dissolve, so it sinks.",
+    "distractor_feedback": {
+     "a": "Treating both solids the same is the trap here. Salt is soluble, so it does not simply sit at the bottom the way sand does.",
+     "c": "Sand is insoluble. No amount of shaking makes sand dissolve into water.",
+     "d": "This reverses the two materials. It is the salt that dissolves and the sand that stays as solid grains."
+    }
+   }
+  ]
+ },
+ {
+  "num": 12,
+  "title": "Quick wins: gravity, animal senses, digestion, and design choices",
+  "tag": "Refresh",
+  "needs_image": false,
+  "content": "<div class=\"content-block\"><h3>Gravity speeds up all falling objects equally</h3><p>Without air resistance, all objects fall together, no matter their mass. On the Moon, a dropped hammer and feather land at the same moment. Air resistance, not gravity, is what slows a feather on Earth.</p></div><div class=\"content-block\"><h3>Moonlight guides sea turtles</h3><p>Sea turtle hatchlings emerge at night and crawl toward the brightest natural light: moonlight reflecting on the ocean. Bright beach lights can fool them into crawling inland instead. Turtle-safe programs use red lights, because turtles barely see red.</p></div><div class=\"content-block\"><h3>Digestion: the nutrient highway</h3><table><thead><tr><th>Organ</th><th>Job</th></tr></thead><tbody><tr><td>Mouth</td><td>Chews and moistens the food</td></tr><tr><td>Esophagus</td><td>A tube that moves food down to the stomach</td></tr><tr><td>Stomach</td><td>Churns the food and breaks it down</td></tr><tr><td>Small intestine</td><td>Absorbs nutrients into the bloodstream</td></tr><tr><td>Large intestine</td><td>Absorbs water from the leftover material</td></tr></tbody></table></div><div class=\"content-block\"><h3>Choosing a design from a chart</h3><p>Engineers judge designs with criteria, which say what the design must do, and constraints, which set limits such as cost or time. The best design meets every criterion and stays inside every constraint. Check the chart row by row, and cross out any design that fails even one requirement.</p></div><div class=\"content-block\"><h3>What to watch for</h3><p>A common trap is thinking a heavier object falls faster. With no air, gravity speeds up all objects equally. Another trap is expecting hatchlings to head for shoreline lights. Healthy hatchlings follow the moonlight on the water. Beaches use red lights because turtles barely notice red. Remember that the esophagus only moves food along; the small intestine does the absorbing. And a winning design must pass every requirement, not just one.</p></div>",
+  "questions": [
+   {
+    "stem": "On the Moon, an astronaut drops a hammer and a feather from the same height at the same moment. There is no air on the Moon. What happens?",
+    "choices": {
+     "a": "They land on the ground at the same moment",
+     "b": "The hammer lands first because it is heavier",
+     "c": "The feather lands first because it is lighter",
+     "d": "They both float because the Moon has no gravity"
+    },
+    "correct": "a",
+    "explain": "<strong>Answer A is correct.</strong> With no air resistance, gravity speeds up every object equally, so they land together.",
+    "distractor_feedback": {
+     "b": "This is the heavier-falls-faster trap. Without air, gravity speeds up every object by the same amount.",
+     "c": "Lightness gives no head start. With no air, mass does not change fall speed at all.",
+     "d": "The Moon does have gravity, about one sixth of Earth's, which is why astronauts can walk there."
+    }
+   },
+   {
+    "stem": "On a wild beach far from any town, sea turtle hatchlings dig out of their nest at night. They need to find the ocean quickly. Toward what are they most likely to crawl?",
+    "choices": {
+     "a": "The red glow used by turtle patrol volunteers",
+     "b": "The dark shadows of the dunes behind the nest",
+     "c": "The moonlight reflecting off the ocean waves",
+     "d": "The warmth rising from the wet sand by the water"
+    },
+    "correct": "c",
+    "explain": "<strong>Answer C is correct.</strong> Hatchlings steer toward the brightest light over the water, which on a dark beach is reflected moonlight.",
+    "distractor_feedback": {
+     "a": "Red light is used by turtle patrols exactly because hatchlings barely notice it.",
+     "b": "Shadows offer no light cue. Hatchlings move toward brightness, not darkness.",
+     "d": "Hatchlings steer by light, not by warmth rising from the sand."
+    }
+   },
+   {
+    "stem": "After you eat a sandwich, your body breaks the food into nutrients it can use. Which organ absorbs most of those nutrients into your bloodstream?",
+    "choices": {
+     "a": "The esophagus, the tube leading down to the stomach",
+     "b": "The small intestine, the long coiled tube after the stomach",
+     "c": "The stomach, the stretchy bag that churns up the food",
+     "d": "The large intestine, the last section before waste leaves"
+    },
+    "correct": "b",
+    "explain": "<strong>Answer B is correct.</strong> The small intestine has a huge inner surface that absorbs nutrients into the bloodstream.",
+    "distractor_feedback": {
+     "a": "This is the passage-tube trap. The esophagus only carries food downward; it does not absorb nutrients.",
+     "c": "The stomach churns and breaks food down, but most nutrients are not absorbed there.",
+     "d": "The large intestine mainly absorbs water near the end of digestion."
+    }
+   },
+   {
+    "stem": "A town must choose a flood barrier. It must block 2 meters of water, install in one day, and cost under 10,000 dollars. Sandbags block 1 meter, take 1 day, and cost 2,000 dollars. Flood doors block 2 meters, take 5 days, and cost 9,000 dollars. An inflatable dam blocks 2 meters, takes 1 day, and costs 8,000 dollars. A concrete wall blocks 3 meters, takes 30 days, and costs 30,000 dollars. Which option meets every requirement?",
+    "choices": {
+     "a": "The concrete wall, because it blocks the deepest water of all four",
+     "b": "The flood doors, because they block enough water at a lower cost",
+     "c": "The sandbags, because they are by far the cheapest option listed",
+     "d": "The inflatable dam, because it meets every criterion and the cost limit"
+    },
+    "correct": "d",
+    "explain": "<strong>Answer D is correct.</strong> Only the inflatable dam blocks 2 meters, installs in one day, and stays under 10,000 dollars.",
+    "distractor_feedback": {
+     "a": "The wall blocks the most water, but it fails the one-day install and goes far over budget. One strong row cannot rescue a failing choice.",
+     "b": "This choice fails the install-in-one-day criterion, since it takes five days. A design must pass every requirement.",
+     "c": "Cheap is not one of the criteria here. Sandbags block only 1 meter, which fails the 2-meter requirement."
+    }
+   },
+   {
+    "stem": "Maya visits a lab with a giant vacuum chamber that has no air inside. She drops a 1-kilogram ball and a 5-kilogram ball from the same height. What will she observe, and why?",
+    "choices": {
+     "a": "The heavy ball lands first, since heavier objects always fall faster",
+     "b": "Both balls land together, since gravity speeds up all objects equally",
+     "c": "The light ball lands first, since it has less weight slowing it down",
+     "d": "Both balls drift down slowly, since a vacuum weakens gravity's pull"
+    },
+    "correct": "b",
+    "explain": "<strong>Answer B is correct.</strong> Gravity speeds up all objects by the same amount, so with no air both balls land at the same time.",
+    "distractor_feedback": {
+     "a": "This is the heavier-falls-faster trap again. Extra mass does not add extra speed when there is no air.",
+     "c": "Less weight does not help an object fall. In a vacuum, mass makes no difference either way.",
+     "d": "A vacuum removes air, not gravity. Gravity pulls just as strongly with no air around."
+    }
+   }
+  ]
+ }
+]
